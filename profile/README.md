@@ -29,6 +29,14 @@
 
 ---
 
+## 🌍 Live Multiplayer Season Update — Claim Your Country S2 (`2027 Global Flag Cup`)
+
+| Live 3D Globe Preview | Season 2 Dispatch · Parachute Drop (`+800 Starter Charges`) · Guides |
+| :--- | :--- |
+| [![](https://foolfishgames.com/og/card/en/claim-your-country.jpg)](https://foolfishgames.com/game/claim-your-country/?gift=S2PARACHUTE) | **[Claim Your Country S2 — 2027 Global Flag Cup](https://foolfishgames.com/game/claim-your-country/?gift=S2PARACHUTE)**<br/>`世界地図・国盗り合戦 S2` · `世界地圖領土爭奪戰 S2` · `世界地图领土争夺战 S2` · `세계지도 영토 전쟁 S2`<br/>_🔴 S2 LIVE · 235-Flag 3D Globe Battle · 100% No-Pay-to-Win · 🌐 Web + 📱 [Android App](https://play.google.com/store/apps/details?id=app.foolfish.games)_<br/>Real-time synchronized 3D WebGL world map across 235 territories with **+800 Parachute Starter Charges (`S2PARACHUTE`)**, strict 8-CPS fair-play cap, 1.25× Homeland Reclaim bonus, cooperative 5% Hold rallies, and 6-hour Alien Boss invasions.<br/>🪂 **Parachute Play (+800 ⚡):** [EN](https://foolfishgames.com/game/claim-your-country/?gift=S2PARACHUTE) · [日本語](https://foolfishgames.com/ja/game/claim-your-country/?gift=S2PARACHUTE) · [繁體中文](https://foolfishgames.com/zh-hant/game/claim-your-country/?gift=S2PARACHUTE) · [简体中文](https://foolfishgames.com/zh-hans/game/claim-your-country/?gift=S2PARACHUTE) · [한국어](https://foolfishgames.com/ko/game/claim-your-country/?gift=S2PARACHUTE) · [ES](https://foolfishgames.com/es/game/claim-your-country/?gift=S2PARACHUTE) · [PT](https://foolfishgames.com/pt/game/claim-your-country/?gift=S2PARACHUTE)<br/>📡 **S2 Hub & Mobile VIP:** [S2 Guide & Flag Matrix](https://foolfishstudio.github.io/foolfish-games/claim-your-country-s2/) · [S2 Patch Notes](https://foolfishgames.com/blog/claim-your-country-s2-global-flag-cup/) · [Google Play (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games) · [7-Day VIP + 👑 24K Gold Skin](https://foolfishgames.com/app/claim-your-country/) |
+
+---
+
 ## 🤖 Connect AI Agents via Model Context Protocol (`com.foolfishgames/games`)
 
 Connect Claude, Cursor, VS Code, Windsurf, or any MCP client directly to the free read-only FoolFish Games catalog (`search_games`, `get_game`, `recommend_games`, `search_guides`, `get_guide` — no API key required):
