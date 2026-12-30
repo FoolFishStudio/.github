@@ -1,20 +1,30 @@
-# 🐟 FoolFish Studio — Instant-Play 3D, Physics & Anomaly Games (Web & Google Play)
+# 🐟 FoolFish Studio — Instant-Play 3D Action, Rhythm, Co-op & Anomaly Games (Web & Google Play)
 
 [![Play on FoolFishGames.com](https://img.shields.io/badge/Play_Instantly-FoolFishGames.com-f59e0b?style=for-the-badge)](https://foolfishgames.com/)
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-FoolFish_Games_(Android)-34a853?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=app.foolfish.games)
-[![Official Showcase](https://img.shields.io/badge/Official_Showcase-foolfishstudio.github.io-10b981?style=for-the-badge)](https://foolfishstudio.github.io/)
+[![Official Showcase](https://img.shields.io/badge/Official_Showcase-foolfishstudio.github.io-10b981?style=for-the-badge)](https://foolfishstudio.github.io/foolfish-games/)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable_HTTP_Live-38bdf8?style=for-the-badge)](https://foolfishgames.com/ai-game-tools/mcp/)
 
-**Zero Login Wall · 0% Pay-to-Win · Instant WebGL/HTML5 Play + Official Android App on Google Play + Open AI Game Discovery MCP**
+**Zero Login Wall · 0% Pay-to-Win · 49+ Instant WebGL/HTML5 Originals + Official Android App on Google Play + Open AI Game Discovery MCP**
 
 🌐 **Play Live Web Portal:** [foolfishgames.com](https://foolfishgames.com/) · [日本語 (`/ja/`)](https://foolfishgames.com/ja/) · [繁體中文 (`/zh-hant/`)](https://foolfishgames.com/zh-hant/) · [简体中文 (`/zh-hans/`)](https://foolfishgames.com/zh-hans/) · [한국어 (`/ko/`)](https://foolfishgames.com/ko/) · [Español (`/es/`)](https://foolfishgames.com/es/) · [Português (`/pt/`)](https://foolfishgames.com/pt/)
-📱 **Official Android App (Google Play — Live):** **[FoolFish: Instant Mini Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)** — Swipe discovery feed, 20+ touch-optimized originals, cloud daily game drops & cross-platform save sync
-🕹️ **Official GitHub Pages Showcase & MCP Bridge:** **[foolfishstudio.github.io](https://foolfishstudio.github.io/)** · [`FoolFishStudio/foolfish-games`](https://github.com/FoolFishStudio/foolfish-games)
-🤖 **Machine-Readable Search & AI Catalogs:** [`foolfishstudio.github.io/llms.txt`](https://foolfishstudio.github.io/llms.txt) · [`foolfishgames.com/llms.txt`](https://foolfishgames.com/llms.txt) · [`llms-full.txt`](https://foolfishgames.com/llms-full.txt) · Streamable HTTP MCP `https://foolfishgames.com/mcp`
+📱 **Official Android App (Google Play — Live):** **[FoolFish: Instant Mini Games (`app.foolfish.games`)](https://play.google.com/store/apps/details?id=app.foolfish.games)** — Swipe discovery feed, 23+ touch-optimized originals, 7-Day Ad-Free VIP + 24K Gold skins, cloud daily game drops & cross-platform save sync
+🕹️ **Official GitHub Pages Showcase & MCP Bridge:** **[foolfishstudio.github.io/foolfish-games/](https://foolfishstudio.github.io/foolfish-games/)** · [`FoolFishStudio/foolfish-games`](https://github.com/FoolFishStudio/foolfish-games)
+🤖 **Machine-Readable Search & AI Catalogs:** [`foolfishstudio.github.io/foolfish-games/llms.txt`](https://foolfishstudio.github.io/foolfish-games/llms.txt) · [`foolfishgames.com/llms.txt`](https://foolfishgames.com/llms.txt) · [`llms-full.txt`](https://foolfishgames.com/llms-full.txt) · Streamable HTTP MCP `https://foolfishgames.com/mcp`
 
 ---
 
-## 🔥 Flagship Originals (Play Instantly on Web or via the Google Play Android App)
+## ✨ 2027 New Year Flagship Trio (Instant Web Browser + Official Android App 7-Day Ad-Free VIP)
+
+| Live Preview | Flagship Title · Verifiable Mechanics · Dual-End Web & Android VIP Links |
+| :--- | :--- |
+| [![](https://foolfishgames.com/og/card/en/rain-or-shine.jpg)](https://foolfishgames.com/game/rain-or-shine/) | **[Rain or Shine · 雨天決行](https://foolfishgames.com/game/rain-or-shine/)**<br/>`雨天決行` · `우천결행` · `Rain or Shine 3D`<br/>_☔ 3D Umbrella Katana Parry Action · 🌐 Web + 📱 [Android 7-Day VIP](https://foolfishgames.com/app/rain-or-shine/)_<br/>Turn a rainy walk home into a 3-boss Sekiro-style sword duel: close your umbrella for iaido slashes, pop it open on the impact frame to shatter enemy posture, gather rainwater for spinning splash counterattacks, and rank on millisecond global speedrun leaderboards.<br/>▶ **Play & Guides:** [EN](https://foolfishgames.com/game/rain-or-shine/) · [日本語](https://foolfishgames.com/ja/game/rain-or-shine/) · [한국어](https://foolfishgames.com/ko/game/rain-or-shine/) · [繁體中文](https://foolfishgames.com/zh-hant/game/rain-or-shine/) · [ES](https://foolfishgames.com/es/game/rain-or-shine/) · [PT](https://foolfishgames.com/pt/game/rain-or-shine/) · [Showcase Hub](https://foolfishstudio.github.io/foolfish-games/rain-or-shine/) · [Parry Guide](https://foolfishgames.com/blog/rain-or-shine-guide/) |
+| [![](https://foolfishgames.com/og/card/en/kanaderu.jpg)](https://foolfishgames.com/game/kanaderu/) | **[Kanaderu · かなでる](https://foolfishgames.com/game/kanaderu/)**<br/>`かなでる` · `카나데루` · `3D 敲釘子木工 ASMR 音遊`<br/>_🔨 3.5 MB Portrait & Landscape 3D Carpentry ASMR Rhythm · 🌐 Web + 📱 [Android 7-Day VIP](https://foolfishgames.com/app/kanaderu/)_<br/>Tap straight nails on the beat to synthesize crisp melodies, press-and-hold bent nails to wrench them out with wood-shaving sparks, and craft 60+ escalating creations from doghouses to Earth and a cosmic Black Hole across Normal, Endless & Song modes with live JST daily rankings.<br/>▶ **Play & Guides:** [EN](https://foolfishgames.com/game/kanaderu/) · [日本語](https://foolfishgames.com/ja/game/kanaderu/) · [한국어](https://foolfishgames.com/ko/game/kanaderu/) · [繁體中文](https://foolfishgames.com/zh-hant/game/kanaderu/) · [ES](https://foolfishgames.com/es/game/kanaderu/) · [PT](https://foolfishgames.com/pt/game/kanaderu/) · [Showcase Hub](https://foolfishstudio.github.io/foolfish-games/kanaderu/) · [Song Guide](https://foolfishgames.com/blog/kanaderu-guide/) |
+| [![](https://foolfishgames.com/og/card/en/cold-bore.jpg)](https://foolfishgames.com/game/cold-bore/) | **[Cold Bore](https://foolfishgames.com/game/cold-bore/)**<br/>`コールド・ボア` · `콜드 보어` · `AC-130 熱成像砲艇與雙人連線`<br/>_🚁 3D AC-130 Thermal Gunship, Sub Torpedo, Sniper & Live 2P Co-op · 🌐 Web + 📱 [Android 7-Day VIP](https://foolfishgames.com/app/cold-bore/)_<br/>Zero-install WebGL2 multi-perspective military campaign + 1-link live 2-player WebSocket co-op (`?coop=`): command 25mm/40mm/105mm white-hot AC-130 FLIR fire support across desert, oilfield & blizzard maps, steer wire-guided submarine torpedoes, and calculate snowy ridge windage sniping.<br/>▶ **Play & Guides:** [EN](https://foolfishgames.com/game/cold-bore/) · [日本語](https://foolfishgames.com/ja/game/cold-bore/) · [한국어](https://foolfishgames.com/ko/game/cold-bore/) · [繁體中文](https://foolfishgames.com/zh-hant/game/cold-bore/) · [ES](https://foolfishgames.com/es/game/cold-bore/) · [PT](https://foolfishgames.com/pt/game/cold-bore/) · [Showcase Hub](https://foolfishstudio.github.io/foolfish-games/cold-bore/) · [Tactical Guide](https://foolfishgames.com/blog/cold-bore-guide/) |
+
+---
+
+## 🔥 Viral Hits & Evergreen Flagships (Web & Google Play Android App)
 
 | Live Preview | Game · Mechanics · Direct Multi-Platform Links |
 | :--- | :--- |
